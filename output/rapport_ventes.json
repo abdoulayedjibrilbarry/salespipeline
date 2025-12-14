@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "date_rapport": "2025-12-13 22:58:46",
+    "lignes_analysees": 13,
+    "doublons_supprimes": 1,
+    "lignes_invalides_supprimees": 2
+  },
+  "kpis": {
+    "ca_total": 1094.83,
+    "panier_moyen": 84.22,
+    "nb_commandes": 13,
+    "nb_clients_uniques": 9,
+    "ca_moyen_par_client": 121.65
+  },
+  "details": {
+    "commande_min": 15.0,
+    "commande_max": 199.99,
+    "quantite_totale_vendue": 24
+  }
+}
